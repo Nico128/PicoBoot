@@ -1,3 +1,6 @@
+Fork from https://github.com/webhdx/PicoBoot
+But with gekkoboot r9.4 patched to launch native IPL if no ipl.dol is found on the SD card.
+
 <img src="/assets/PicoBoot.png" alt="PicoBoot" align="left"/>
 
 
