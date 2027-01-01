@@ -39,7 +39,7 @@ jobs:
           )
           repl = (
               'if (!dol) {\n'
-              '\t\tkprintf("No DOL found! Rebooting into original IPL...\\n");\n'
+              '\t\tkprintf("No DOL found! Rebooting into original IPL...");\n'
               '\t\tdelay_exit();\n'
               '\t\treturn 0;\n'
               '\t}'
