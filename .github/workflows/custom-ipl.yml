@@ -6,7 +6,7 @@ on:
 jobs:
   gekkoboot:
     runs-on: ubuntu-latest
-    container: devkitpro/devkitppc:latest
+    container: devkitpro/devkitppc:20250102
     steps:
       - name: Install build deps
         run: |
